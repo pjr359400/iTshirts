@@ -20,4 +20,8 @@ __pycache__/
 
 # OS
 .DS_Store
+<<<<<<< HEAD
 Thumbs.db
+=======
+Thumbs.db
+>>>>>>> 4f72645642d7cc432dfb13fbba2a70ba37703a33
